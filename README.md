@@ -1,3 +1,11 @@
+# What's Your Coffee Personality?
+
+A personality quiz for Basecamp Coffee. Answer 5 questions to get a personalized brew recommendation.
+
+**Live site:** https://base-coffee-q.vercel.app/
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
